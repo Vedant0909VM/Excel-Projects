@@ -1,4 +1,8 @@
 # Microsoft Excel Data Analytics & Interactive Dashboards Portfolio
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-Dashboards-217346?style=flat)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-107C41?style=flat)
+![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-KPI%20Modeling-2B579A?style=flat)
+![Python](https://img.shields.io/badge/Python-pandas-3776AB?style=flat&logo=python&logoColor=white)
 
 A collection of three end-to-end data analysis, ETL cleaning, and executive dashboarding projects built in **Microsoft Excel**. Together, these workbooks demonstrate Power Query data transformation, dynamic formula engineering, multi-dimensional Pivot Tables, interactive Slicers, and KPI visualization across commercial finance, manufacturing operations, and B2B textile sales.
 
